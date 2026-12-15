@@ -11,3 +11,5 @@ PowerBlastX: https://youtube.com/powerblastx
 
 Disclaimer:
 This driver was partly or entirely created by AI (OpenAI Codex and Claude AI)
+
+For safety reasons, DO NOT USE THIS ON YOUR MAIN WI-FI NETWORK. ALSO MAKE SURE YOU KNOW THIS SOFTWARE COMES WITH ABSOLUTELY NO WARRANTY. Windows Vista is an OLD UNSUPPORTED OPERATING SYSTEM, YOU MIGHT GET HACKED
